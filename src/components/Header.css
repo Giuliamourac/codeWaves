@@ -1,0 +1,19 @@
+.chat-header 
+{
+  text-align: center;
+  color: #002366;
+  padding: 20px 0;
+}
+
+.chat-header h1 
+{
+  font-size: 2em;
+  font-weight: bold;
+  margin: 0;
+}
+
+.chat-header p 
+{
+  margin: 0;
+  font-size: 0.9em;
+}

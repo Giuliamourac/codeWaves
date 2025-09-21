@@ -5,7 +5,7 @@ const SuggestedQuestions = ({ onQuestionClick }) => {
   const questions = [
     'Qual o horário do próximo navio que irá atracar?',
     'Algum barco que irá atracar hoje tem pendências?',
-    'Desejo a planilha de navios de hoje',
+    'Desejo a lista de navios de hoje',
   ];
 
   return (

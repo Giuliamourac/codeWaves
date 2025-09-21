@@ -19,7 +19,7 @@ const ChatWindow = ({ messages }) => {
       {messages.map((msg) => (
         <div key={msg.id} className={`chat-message ${msg.sender}`}>
           {msg.sender === 'bot' && (
-            <img src={containerIcon} alt="Bot Icon" className="avatar" />
+            <img src="../public/whale.png" alt="Bot Icon" className="avatar"/>
           )}
           <div className="message-bubble">
             {msg.sender === 'bot' ? (

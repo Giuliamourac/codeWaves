@@ -3,9 +3,9 @@ import './SuggestedQuestions.css';
 
 const SuggestedQuestions = ({ onQuestionClick }) => {
   const questions = [
-    'Qual o horário do próximo navio que irá atracar?',
-    'Algum barco que irá atracar hoje tem pendências?',
-    'Desejo a lista de navios de hoje',
+    'Quais navios estão programados para hoje?',
+    'Qual é o horário de chegada do próximo navio?',
+    'Há alguma pendência para os navios que atracam hoje?',
   ];
 
   return (
